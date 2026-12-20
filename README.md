@@ -25,7 +25,13 @@ npx skills use wsjwong/privacy-settings-uk@privacy-settings-uk
 npx skills add wsjwong/privacy-settings-uk
 ```
 
-For [OpenClaw](https://docs.openclaw.ai/tools/skills), run the command above in your agent’s workspace with `--agent openclaw --project --copy`.
+**OpenClaw:** use [Install in OpenClaw on ClawHub](https://clawhub.ai/wsjwong/skills/privacy-settings-uk) or run the [workspace install command](https://docs.openclaw.ai/tools/skills):
+
+```sh
+openclaw skills install @wsjwong/privacy-settings-uk
+```
+
+ClawHub v0.1.0 contains the same six Markdown files as [GitHub v1.0.0](https://github.com/wsjwong/privacy-settings-uk/releases/tag/v1.0.0).
 
 No agent or terminal? Browse the guides below. Look before you tap: some buttons save immediately. If you’re waiting for cashback to track, leave the rewards site and retailer alone until it does.
 
