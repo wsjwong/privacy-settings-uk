@@ -19,11 +19,13 @@ Ask before making any changes.
 npx skills use wsjwong/privacy-settings-uk@privacy-settings-uk
 ```
 
-**Or install** for your preferred agent:
+**Or install** from [skills.sh](https://www.skills.sh/wsjwong/privacy-settings-uk/privacy-settings-uk) for your preferred agent:
 
 ```sh
 npx skills add wsjwong/privacy-settings-uk
 ```
+
+For [OpenClaw](https://docs.openclaw.ai/tools/skills), run the command above in your agent’s workspace with `--agent openclaw --project --copy`.
 
 No agent or terminal? Browse the guides below. Look before you tap: some buttons save immediately. If you’re waiting for cashback to track, leave the rewards site and retailer alone until it does.
 
@@ -53,6 +55,8 @@ Illustrative, not a report on your accounts:
 ## What gets access?
 
 The skill is Markdown only. It ships no scripts, credentials, analytics or background jobs. It grants no permissions. The agent can give manual steps without access, or inspect an authorised browser session. Phone control is optional and separate. The agent should wait for your approval before changing anything, then reopen each setting to verify it.
+
+Reading live pages exposes an agent to untrusted text. Approved changes can persist after the review. For a read-only check, say **“Audit only. Do not make changes.”** Use a read-only session if available, or ask for instructions without giving the agent access. See the [independent scans](https://www.skills.sh/wsjwong/privacy-settings-uk/privacy-settings-uk) and [Snyk’s risk notes](https://www.skills.sh/wsjwong/privacy-settings-uk/privacy-settings-uk/security/snyk).
 
 Your agent, model provider and installer have their own data policies. The [skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/troubleshooting.md#telemetry) uses telemetry by default. To avoid the CLI, download the repository and copy only `skills/privacy-settings-uk/` into your agent’s skills directory. Never paste login details or codes into a chat or issue.
 
